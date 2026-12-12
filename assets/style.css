@@ -1,0 +1,62 @@
+:root{
+  --verde:#0b7a43; --verde-escuro:#075c31; --amarelo:#ffc400; --azul:#1450a0;
+  --fundo:#f6f7f4; --cartao:#ffffff; --texto:#1c2420; --muted:#5a6660; --borda:#e2e7e1;
+  --vermelho:#c62828; --raio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--fundo);color:var(--texto);font-size:18px;line-height:1.55}
+a{color:var(--azul);text-decoration:none}
+a:hover{text-decoration:underline}
+.topo{background:var(--verde-escuro);color:#fff;padding:14px 16px}
+.topo .interno{max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px}
+.logo{font-size:26px;font-weight:800;color:#fff;letter-spacing:-.5px}
+.logo span{color:var(--amarelo)}
+.logo:hover{text-decoration:none}
+.slogan{font-size:14px;opacity:.9;width:100%}
+nav.menu{display:flex;flex-wrap:wrap;gap:6px}
+nav.menu a{color:#fff;background:rgba(255,255,255,.14);padding:7px 12px;border-radius:999px;font-size:15px;font-weight:600}
+nav.menu a:hover{background:rgba(255,255,255,.28);text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 10px;letter-spacing:-.5px}
+h2{font-size:23px;margin:30px 0 10px;letter-spacing:-.3px}
+h3{font-size:19px;margin:20px 0 8px}
+p{margin:10px 0}
+.atualizado{color:var(--muted);font-size:15px}
+.resposta{background:#e8f5ec;border:2px solid var(--verde);border-radius:var(--raio);padding:16px 18px;font-size:20px;margin:16px 0}
+.resposta strong{color:var(--verde-escuro)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:var(--raio);padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.cartao h2,.cartao h3{margin-top:0}
+.cartao .grande{font-size:26px;font-weight:800;color:var(--verde-escuro);line-height:1.25}
+.botao{display:inline-block;background:var(--verde);color:#fff;font-weight:700;padding:12px 20px;border-radius:10px;margin-top:10px;font-size:17px}
+.botao:hover{background:var(--verde-escuro);text-decoration:none}
+.botao.amarelo{background:var(--amarelo);color:#231f00}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06);margin:14px 0}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--borda);font-size:17px}
+th{background:var(--verde-escuro);color:#fff}
+tr:last-child td{border-bottom:none}
+tr.destaque td{background:#fff7d6;font-weight:700}
+.dezenas{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.bola{width:52px;height:52px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18)}
+.bola.mega{background:#209869}.bola.lotofacil{background:#930089}.bola.quina{background:#260085}
+.seletor{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.seletor button{font-size:18px;font-weight:700;padding:10px 16px;border-radius:10px;border:2px solid var(--verde);background:#fff;color:var(--verde-escuro);cursor:pointer}
+.seletor button.ativo{background:var(--verde);color:#fff}
+.publicidade{border:2px dashed #c9d2c9;background:#fbfcfa;color:var(--muted);border-radius:var(--raio);padding:22px 16px;text-align:center;margin:22px 0;font-size:15px}
+.publicidade .rotulo{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+.banner-cod{background:linear-gradient(135deg,#fff3c4,#ffe082);border:2px solid var(--amarelo);border-radius:var(--raio);padding:18px;margin:22px 0;text-align:center}
+.banner-cod .titulo{font-size:23px;font-weight:800}
+.banner-cod .selo{display:inline-block;background:var(--vermelho);color:#fff;font-weight:800;padding:4px 12px;border-radius:6px;letter-spacing:.5px}
+.whats{background:#128c4a;color:#fff;border-radius:var(--raio);padding:20px;margin:22px 0;text-align:center}
+.whats .titulo{font-size:22px;font-weight:800}
+.whats .botao{background:#fff;color:#0b6e39}
+.aviso{background:#fff8e1;border:1px solid #f0d98c;border-radius:var(--raio);padding:14px 18px;font-size:16px;margin:18px 0}
+.faq details{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+footer{background:#10231a;color:#d7e2da;padding:28px 16px;font-size:15px}
+footer .interno{max-width:980px;margin:0 auto}
+footer a{color:#ffd54f}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px}
+.fontes{font-size:14px;opacity:.92}
+@media(max-width:560px){h1{font-size:26px}.bola{width:46px;height:46px;font-size:18px}body{font-size:17px}}
